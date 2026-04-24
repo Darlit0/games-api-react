@@ -1,5 +1,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Project React with API rawg.io(https://rawg.io/apidocs) for game data
+
+# Member of the project:
+- Gréjon Maxime (https://github.com/Darlit0)
+- Chalot Emmanuel
+
+
 ## Getting Started
 
 First, run the development server:
